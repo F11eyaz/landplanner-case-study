@@ -29,7 +29,7 @@ Landplanner was created to centralize this information and give non-technical us
 
 I worked as a full-stack developer on Landplanner.
 
-In practice это означало:
+In practice:
 
 - backend: NestJS, PostgreSQL, TypeORM, plus some Python/FastAPI microservices;
 - frontend: React, TypeScript, Redux Toolkit, Material UI;

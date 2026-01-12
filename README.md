@@ -106,6 +106,17 @@ Complex screens often show data from multiple related entities. We use explicit 
 
 Operations that change links between plots and projects are always logged with action type, status and user. This matches the business expectation: people need to know who changed what when decisions worth a lot of money depend on this data.
 
+## Impact and metrics
+
+| Metric | Value |
+|--------|-------|
+| Cities covered | 6 |
+| Monthly exports/reports | 30+ |
+| Land plots analyzed per month | 40 |
+| Competitor polygons identified per month | 30 |
+
+For the business, Landplanner became the single source of truth for land plots and projects. Analysts can prepare reports much faster - before, they had to manually collect data from multiple sources. Now they can see restrictions and risks directly on the map in real-time. Automated data sync means fewer manual errors and less time spent on data entry.
+
 ## Outcome and what I learned
 
 For the business, Landplanner became a single place where planners, analysts and managers can:
